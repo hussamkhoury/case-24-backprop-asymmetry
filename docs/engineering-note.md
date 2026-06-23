@@ -1,8 +1,7 @@
 # Engineering Note — The Computational Asymmetry of Backpropagation
 
 > An ML-engineering write-up: the problem, the math, the implementation, the
-> measurements, and the production relevance. Written to be read by someone
-> deciding whether I understand training systems.
+> measurements, and the production relevance.
 
 ---
 
